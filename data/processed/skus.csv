@@ -1,0 +1,221 @@
+sku,description,category,vendor_id,vendor_name,vendor_type,uom,shelf_life_days,base_cost,target_margin_pct,case_pack
+SKU0001,Deli Item 0001,Deli,V008,Local Vendor 08,Local,LB,11,2.04,0.21,8
+SKU0002,Fresh Produce Item 0002,Fresh Produce,V008,Local Vendor 08,Local,LB,11,4.8,0.25,1
+SKU0003,Meat Item 0003,Meat,V020,Local Vendor 20,Local,EA,9,8.27,0.29,10
+SKU0004,Fresh Produce Item 0004,Fresh Produce,V009,Mainland Vendor 09,Mainland,CS,10,5.65,0.25,24
+SKU0005,Fresh Produce Item 0005,Fresh Produce,V013,Local Vendor 13,Local,CS,17,3.78,0.19,1
+SKU0006,Meat Item 0006,Meat,V010,Local Vendor 10,Local,LB,5,4.45,0.3,10
+SKU0007,Meat Item 0007,Meat,V018,Local Vendor 18,Local,LB,8,25.22,0.26,24
+SKU0008,Fresh Produce Item 0008,Fresh Produce,V007,Local Vendor 07,Local,LB,14,2.28,0.2,8
+SKU0009,Dairy Item 0009,Dairy,V018,Local Vendor 18,Local,EA,9,6.14,0.36,8
+SKU0010,Fresh Produce Item 0010,Fresh Produce,V019,Mainland Vendor 19,Mainland,EA,20,9.6,0.08,1
+SKU0011,Fresh Produce Item 0011,Fresh Produce,V004,Mainland Vendor 04,Mainland,LB,4,3.34,0.19,1
+SKU0012,Fresh Produce Item 0012,Fresh Produce,V011,Local Vendor 11,Local,EA,14,6.37,0.26,10
+SKU0013,Fresh Produce Item 0013,Fresh Produce,V023,Local Vendor 23,Local,LB,20,5.58,0.37,6
+SKU0014,Meat Item 0014,Meat,V021,Local Vendor 21,Local,CS,8,6.59,0.31,24
+SKU0015,Deli Item 0015,Deli,V022,Mainland Vendor 22,Mainland,EA,12,13.17,0.35,24
+SKU0016,Dairy Item 0016,Dairy,V015,Local Vendor 15,Local,EA,3,3.42,0.19,10
+SKU0017,Bakery Item 0017,Bakery,V007,Local Vendor 07,Local,CS,15,4.94,0.19,8
+SKU0018,Bakery Item 0018,Bakery,V010,Local Vendor 10,Local,LB,16,2.43,0.4,8
+SKU0019,Bakery Item 0019,Bakery,V004,Mainland Vendor 04,Mainland,CS,13,5.51,0.08,6
+SKU0020,Fresh Produce Item 0020,Fresh Produce,V008,Local Vendor 08,Local,LB,18,3.1,0.29,24
+SKU0021,Meat Item 0021,Meat,V005,Local Vendor 05,Local,CS,7,12.21,0.27,6
+SKU0022,Fresh Produce Item 0022,Fresh Produce,V015,Local Vendor 15,Local,EA,13,5.54,0.12,1
+SKU0023,Deli Item 0023,Deli,V023,Local Vendor 23,Local,EA,7,4.71,0.18,8
+SKU0024,Dairy Item 0024,Dairy,V002,Mainland Vendor 02,Mainland,CS,5,5.17,0.25,1
+SKU0025,Fresh Produce Item 0025,Fresh Produce,V015,Local Vendor 15,Local,LB,10,11.46,0.29,6
+SKU0026,Fresh Produce Item 0026,Fresh Produce,V003,Local Vendor 03,Local,EA,7,6.03,0.21,8
+SKU0027,Seafood Item 0027,Seafood,V011,Local Vendor 11,Local,CS,3,5.04,0.2,12
+SKU0028,Meat Item 0028,Meat,V022,Mainland Vendor 22,Mainland,LB,9,2.39,0.28,6
+SKU0029,Bakery Item 0029,Bakery,V007,Local Vendor 07,Local,CS,9,14.35,0.31,24
+SKU0030,Fresh Produce Item 0030,Fresh Produce,V010,Local Vendor 10,Local,CS,14,4.48,0.34,12
+SKU0031,Dairy Item 0031,Dairy,V013,Local Vendor 13,Local,CS,4,6.74,0.38,6
+SKU0032,Deli Item 0032,Deli,V011,Local Vendor 11,Local,LB,11,5.0,0.12,6
+SKU0033,Seafood Item 0033,Seafood,V001,Mainland Vendor 01,Mainland,EA,11,12.42,0.22,10
+SKU0034,Seafood Item 0034,Seafood,V022,Mainland Vendor 22,Mainland,EA,12,2.62,0.21,1
+SKU0035,Fresh Produce Item 0035,Fresh Produce,V012,Local Vendor 12,Local,CS,13,7.81,0.28,12
+SKU0036,Bakery Item 0036,Bakery,V009,Mainland Vendor 09,Mainland,CS,10,4.78,0.24,24
+SKU0037,Deli Item 0037,Deli,V013,Local Vendor 13,Local,EA,10,7.53,0.13,10
+SKU0038,Deli Item 0038,Deli,V018,Local Vendor 18,Local,LB,14,3.36,0.25,10
+SKU0039,Dairy Item 0039,Dairy,V002,Mainland Vendor 02,Mainland,CS,4,7.93,0.2,24
+SKU0040,Bakery Item 0040,Bakery,V012,Local Vendor 12,Local,CS,18,5.44,0.18,6
+SKU0041,Meat Item 0041,Meat,V001,Mainland Vendor 01,Mainland,LB,5,4.46,0.27,12
+SKU0042,Seafood Item 0042,Seafood,V017,Local Vendor 17,Local,EA,10,11.11,0.22,6
+SKU0043,Bakery Item 0043,Bakery,V007,Local Vendor 07,Local,CS,15,2.42,0.4,24
+SKU0044,Fresh Produce Item 0044,Fresh Produce,V006,Mainland Vendor 06,Mainland,EA,13,2.59,0.12,10
+SKU0045,Meat Item 0045,Meat,V008,Local Vendor 08,Local,CS,3,5.24,0.18,1
+SKU0046,Fresh Produce Item 0046,Fresh Produce,V010,Local Vendor 10,Local,EA,12,5.63,0.39,12
+SKU0047,Meat Item 0047,Meat,V019,Mainland Vendor 19,Mainland,CS,8,4.76,0.26,1
+SKU0048,Dairy Item 0048,Dairy,V022,Mainland Vendor 22,Mainland,EA,7,3.25,0.25,8
+SKU0049,Seafood Item 0049,Seafood,V019,Mainland Vendor 19,Mainland,LB,19,6.47,0.22,12
+SKU0050,Seafood Item 0050,Seafood,V006,Mainland Vendor 06,Mainland,CS,9,5.86,0.23,12
+SKU0051,Fresh Produce Item 0051,Fresh Produce,V017,Local Vendor 17,Local,CS,13,7.16,0.12,10
+SKU0052,Bakery Item 0052,Bakery,V002,Mainland Vendor 02,Mainland,LB,5,5.12,0.08,8
+SKU0053,Bakery Item 0053,Bakery,V001,Mainland Vendor 01,Mainland,CS,21,4.59,0.18,12
+SKU0054,Seafood Item 0054,Seafood,V017,Local Vendor 17,Local,EA,6,6.23,0.33,1
+SKU0055,Deli Item 0055,Deli,V024,Mainland Vendor 24,Mainland,EA,13,7.65,0.29,6
+SKU0056,Bakery Item 0056,Bakery,V009,Mainland Vendor 09,Mainland,CS,6,2.61,0.17,10
+SKU0057,Meat Item 0057,Meat,V022,Mainland Vendor 22,Mainland,LB,12,5.73,0.36,1
+SKU0058,Bakery Item 0058,Bakery,V003,Local Vendor 03,Local,LB,11,8.27,0.09,24
+SKU0059,Deli Item 0059,Deli,V020,Local Vendor 20,Local,EA,21,5.29,0.25,8
+SKU0060,Fresh Produce Item 0060,Fresh Produce,V004,Mainland Vendor 04,Mainland,EA,11,4.95,0.08,1
+SKU0061,Bakery Item 0061,Bakery,V009,Mainland Vendor 09,Mainland,EA,11,8.05,0.26,1
+SKU0062,Bakery Item 0062,Bakery,V003,Local Vendor 03,Local,LB,16,5.86,0.24,1
+SKU0063,Seafood Item 0063,Seafood,V014,Local Vendor 14,Local,EA,10,10.5,0.28,10
+SKU0064,Seafood Item 0064,Seafood,V023,Local Vendor 23,Local,LB,13,3.37,0.14,1
+SKU0065,Fresh Produce Item 0065,Fresh Produce,V022,Mainland Vendor 22,Mainland,LB,18,4.86,0.26,1
+SKU0066,Bakery Item 0066,Bakery,V022,Mainland Vendor 22,Mainland,EA,14,6.79,0.23,24
+SKU0067,Dairy Item 0067,Dairy,V009,Mainland Vendor 09,Mainland,LB,12,1.67,0.21,24
+SKU0068,Seafood Item 0068,Seafood,V024,Mainland Vendor 24,Mainland,EA,3,5.08,0.23,10
+SKU0069,Deli Item 0069,Deli,V011,Local Vendor 11,Local,CS,17,12.04,0.22,12
+SKU0070,Deli Item 0070,Deli,V020,Local Vendor 20,Local,CS,7,7.09,0.22,8
+SKU0071,Seafood Item 0071,Seafood,V002,Mainland Vendor 02,Mainland,EA,15,2.11,0.26,1
+SKU0072,Dairy Item 0072,Dairy,V009,Mainland Vendor 09,Mainland,LB,4,4.55,0.27,1
+SKU0073,Meat Item 0073,Meat,V003,Local Vendor 03,Local,LB,15,7.05,0.24,24
+SKU0074,Bakery Item 0074,Bakery,V015,Local Vendor 15,Local,EA,12,8.56,0.2,1
+SKU0075,Dairy Item 0075,Dairy,V005,Local Vendor 05,Local,CS,12,5.19,0.3,24
+SKU0076,Seafood Item 0076,Seafood,V022,Mainland Vendor 22,Mainland,LB,6,10.04,0.15,6
+SKU0077,Deli Item 0077,Deli,V002,Mainland Vendor 02,Mainland,EA,17,8.66,0.21,24
+SKU0078,Bakery Item 0078,Bakery,V021,Local Vendor 21,Local,EA,14,10.86,0.3,6
+SKU0079,Dairy Item 0079,Dairy,V002,Mainland Vendor 02,Mainland,LB,10,5.21,0.33,8
+SKU0080,Fresh Produce Item 0080,Fresh Produce,V021,Local Vendor 21,Local,EA,12,5.51,0.17,6
+SKU0081,Bakery Item 0081,Bakery,V018,Local Vendor 18,Local,EA,26,3.49,0.13,6
+SKU0082,Seafood Item 0082,Seafood,V007,Local Vendor 07,Local,EA,13,4.15,0.27,6
+SKU0083,Fresh Produce Item 0083,Fresh Produce,V001,Mainland Vendor 01,Mainland,EA,12,3.05,0.17,8
+SKU0084,Deli Item 0084,Deli,V004,Mainland Vendor 04,Mainland,CS,11,1.5,0.17,24
+SKU0085,Fresh Produce Item 0085,Fresh Produce,V018,Local Vendor 18,Local,EA,11,11.03,0.36,6
+SKU0086,Fresh Produce Item 0086,Fresh Produce,V017,Local Vendor 17,Local,EA,11,3.84,0.23,8
+SKU0087,Bakery Item 0087,Bakery,V024,Mainland Vendor 24,Mainland,EA,15,5.43,0.12,10
+SKU0088,Seafood Item 0088,Seafood,V012,Local Vendor 12,Local,EA,3,8.16,0.11,24
+SKU0089,Dairy Item 0089,Dairy,V024,Mainland Vendor 24,Mainland,LB,9,4.27,0.14,10
+SKU0090,Dairy Item 0090,Dairy,V010,Local Vendor 10,Local,CS,8,3.58,0.2,8
+SKU0091,Bakery Item 0091,Bakery,V005,Local Vendor 05,Local,CS,12,11.44,0.27,24
+SKU0092,Deli Item 0092,Deli,V020,Local Vendor 20,Local,LB,13,4.38,0.08,8
+SKU0093,Dairy Item 0093,Dairy,V004,Mainland Vendor 04,Mainland,LB,11,5.27,0.27,1
+SKU0094,Seafood Item 0094,Seafood,V010,Local Vendor 10,Local,EA,3,5.2,0.29,10
+SKU0095,Fresh Produce Item 0095,Fresh Produce,V013,Local Vendor 13,Local,EA,12,9.14,0.12,6
+SKU0096,Deli Item 0096,Deli,V005,Local Vendor 05,Local,CS,12,4.11,0.31,24
+SKU0097,Fresh Produce Item 0097,Fresh Produce,V006,Mainland Vendor 06,Mainland,CS,9,4.78,0.2,24
+SKU0098,Meat Item 0098,Meat,V017,Local Vendor 17,Local,LB,13,4.71,0.38,8
+SKU0099,Bakery Item 0099,Bakery,V009,Mainland Vendor 09,Mainland,LB,15,3.73,0.26,6
+SKU0100,Fresh Produce Item 0100,Fresh Produce,V024,Mainland Vendor 24,Mainland,EA,14,6.18,0.19,8
+SKU0101,Fresh Produce Item 0101,Fresh Produce,V014,Local Vendor 14,Local,CS,8,8.52,0.23,10
+SKU0102,Meat Item 0102,Meat,V003,Local Vendor 03,Local,CS,9,6.67,0.35,6
+SKU0103,Dairy Item 0103,Dairy,V011,Local Vendor 11,Local,EA,8,1.55,0.26,12
+SKU0104,Seafood Item 0104,Seafood,V002,Mainland Vendor 02,Mainland,LB,7,4.37,0.33,12
+SKU0105,Seafood Item 0105,Seafood,V002,Mainland Vendor 02,Mainland,CS,10,12.28,0.19,10
+SKU0106,Deli Item 0106,Deli,V002,Mainland Vendor 02,Mainland,LB,12,3.98,0.08,6
+SKU0107,Fresh Produce Item 0107,Fresh Produce,V003,Local Vendor 03,Local,LB,19,2.09,0.21,10
+SKU0108,Fresh Produce Item 0108,Fresh Produce,V006,Mainland Vendor 06,Mainland,EA,20,6.28,0.27,6
+SKU0109,Seafood Item 0109,Seafood,V018,Local Vendor 18,Local,CS,4,5.8,0.2,10
+SKU0110,Meat Item 0110,Meat,V018,Local Vendor 18,Local,LB,9,1.88,0.16,12
+SKU0111,Deli Item 0111,Deli,V009,Mainland Vendor 09,Mainland,EA,15,2.59,0.14,10
+SKU0112,Dairy Item 0112,Dairy,V014,Local Vendor 14,Local,CS,9,8.84,0.22,1
+SKU0113,Deli Item 0113,Deli,V016,Mainland Vendor 16,Mainland,LB,10,3.32,0.25,24
+SKU0114,Fresh Produce Item 0114,Fresh Produce,V002,Mainland Vendor 02,Mainland,CS,12,2.79,0.26,10
+SKU0115,Bakery Item 0115,Bakery,V021,Local Vendor 21,Local,EA,18,5.92,0.26,12
+SKU0116,Bakery Item 0116,Bakery,V011,Local Vendor 11,Local,EA,12,12.76,0.26,8
+SKU0117,Bakery Item 0117,Bakery,V017,Local Vendor 17,Local,CS,13,3.9,0.29,8
+SKU0118,Meat Item 0118,Meat,V014,Local Vendor 14,Local,CS,8,7.21,0.26,10
+SKU0119,Dairy Item 0119,Dairy,V023,Local Vendor 23,Local,EA,8,2.72,0.31,8
+SKU0120,Meat Item 0120,Meat,V001,Mainland Vendor 01,Mainland,CS,6,5.83,0.31,6
+SKU0121,Deli Item 0121,Deli,V017,Local Vendor 17,Local,CS,10,2.55,0.34,10
+SKU0122,Deli Item 0122,Deli,V008,Local Vendor 08,Local,CS,7,4.11,0.22,12
+SKU0123,Dairy Item 0123,Dairy,V019,Mainland Vendor 19,Mainland,CS,6,5.98,0.3,10
+SKU0124,Fresh Produce Item 0124,Fresh Produce,V022,Mainland Vendor 22,Mainland,LB,12,7.44,0.26,24
+SKU0125,Meat Item 0125,Meat,V002,Mainland Vendor 02,Mainland,LB,6,5.07,0.13,24
+SKU0126,Meat Item 0126,Meat,V024,Mainland Vendor 24,Mainland,EA,8,11.6,0.27,12
+SKU0127,Bakery Item 0127,Bakery,V024,Mainland Vendor 24,Mainland,CS,14,6.9,0.37,6
+SKU0128,Meat Item 0128,Meat,V003,Local Vendor 03,Local,LB,16,7.37,0.12,8
+SKU0129,Deli Item 0129,Deli,V002,Mainland Vendor 02,Mainland,LB,16,7.58,0.37,24
+SKU0130,Fresh Produce Item 0130,Fresh Produce,V007,Local Vendor 07,Local,LB,13,10.3,0.33,12
+SKU0131,Dairy Item 0131,Dairy,V021,Local Vendor 21,Local,LB,4,9.49,0.17,10
+SKU0132,Bakery Item 0132,Bakery,V021,Local Vendor 21,Local,LB,9,5.83,0.13,6
+SKU0133,Dairy Item 0133,Dairy,V009,Mainland Vendor 09,Mainland,CS,6,5.01,0.25,12
+SKU0134,Meat Item 0134,Meat,V012,Local Vendor 12,Local,LB,12,3.48,0.08,10
+SKU0135,Fresh Produce Item 0135,Fresh Produce,V021,Local Vendor 21,Local,LB,18,8.1,0.21,1
+SKU0136,Meat Item 0136,Meat,V011,Local Vendor 11,Local,LB,3,4.09,0.18,10
+SKU0137,Fresh Produce Item 0137,Fresh Produce,V009,Mainland Vendor 09,Mainland,CS,14,7.05,0.27,12
+SKU0138,Bakery Item 0138,Bakery,V021,Local Vendor 21,Local,LB,13,9.52,0.22,12
+SKU0139,Fresh Produce Item 0139,Fresh Produce,V013,Local Vendor 13,Local,CS,17,3.98,0.22,24
+SKU0140,Fresh Produce Item 0140,Fresh Produce,V015,Local Vendor 15,Local,LB,14,5.67,0.17,10
+SKU0141,Meat Item 0141,Meat,V001,Mainland Vendor 01,Mainland,EA,14,4.51,0.13,8
+SKU0142,Dairy Item 0142,Dairy,V014,Local Vendor 14,Local,EA,7,6.35,0.27,6
+SKU0143,Dairy Item 0143,Dairy,V002,Mainland Vendor 02,Mainland,EA,17,2.03,0.23,12
+SKU0144,Dairy Item 0144,Dairy,V013,Local Vendor 13,Local,CS,11,3.33,0.23,10
+SKU0145,Seafood Item 0145,Seafood,V011,Local Vendor 11,Local,EA,5,7.02,0.35,6
+SKU0146,Deli Item 0146,Deli,V012,Local Vendor 12,Local,CS,16,11.98,0.2,1
+SKU0147,Fresh Produce Item 0147,Fresh Produce,V007,Local Vendor 07,Local,CS,15,12.62,0.25,1
+SKU0148,Seafood Item 0148,Seafood,V020,Local Vendor 20,Local,EA,8,8.51,0.2,24
+SKU0149,Dairy Item 0149,Dairy,V013,Local Vendor 13,Local,LB,4,15.76,0.28,10
+SKU0150,Fresh Produce Item 0150,Fresh Produce,V024,Mainland Vendor 24,Mainland,LB,11,4.28,0.3,12
+SKU0151,Fresh Produce Item 0151,Fresh Produce,V014,Local Vendor 14,Local,LB,13,2.96,0.37,12
+SKU0152,Dairy Item 0152,Dairy,V012,Local Vendor 12,Local,CS,3,4.21,0.14,24
+SKU0153,Meat Item 0153,Meat,V012,Local Vendor 12,Local,EA,8,4.39,0.37,1
+SKU0154,Dairy Item 0154,Dairy,V008,Local Vendor 08,Local,EA,3,5.98,0.21,12
+SKU0155,Seafood Item 0155,Seafood,V002,Mainland Vendor 02,Mainland,LB,11,7.57,0.23,6
+SKU0156,Bakery Item 0156,Bakery,V016,Mainland Vendor 16,Mainland,LB,17,7.32,0.18,24
+SKU0157,Fresh Produce Item 0157,Fresh Produce,V007,Local Vendor 07,Local,CS,9,11.42,0.1,12
+SKU0158,Seafood Item 0158,Seafood,V015,Local Vendor 15,Local,CS,12,8.15,0.35,6
+SKU0159,Bakery Item 0159,Bakery,V016,Mainland Vendor 16,Mainland,LB,13,6.54,0.13,8
+SKU0160,Bakery Item 0160,Bakery,V007,Local Vendor 07,Local,EA,14,9.46,0.21,12
+SKU0161,Dairy Item 0161,Dairy,V001,Mainland Vendor 01,Mainland,CS,9,4.92,0.23,6
+SKU0162,Deli Item 0162,Deli,V017,Local Vendor 17,Local,CS,15,2.04,0.37,1
+SKU0163,Fresh Produce Item 0163,Fresh Produce,V009,Mainland Vendor 09,Mainland,CS,13,12.11,0.3,6
+SKU0164,Deli Item 0164,Deli,V014,Local Vendor 14,Local,EA,12,4.61,0.23,10
+SKU0165,Fresh Produce Item 0165,Fresh Produce,V005,Local Vendor 05,Local,EA,17,1.41,0.2,12
+SKU0166,Deli Item 0166,Deli,V003,Local Vendor 03,Local,CS,14,3.79,0.23,6
+SKU0167,Meat Item 0167,Meat,V004,Mainland Vendor 04,Mainland,LB,9,9.27,0.21,1
+SKU0168,Fresh Produce Item 0168,Fresh Produce,V007,Local Vendor 07,Local,LB,10,3.12,0.27,24
+SKU0169,Dairy Item 0169,Dairy,V008,Local Vendor 08,Local,EA,5,3.77,0.14,1
+SKU0170,Deli Item 0170,Deli,V003,Local Vendor 03,Local,LB,13,3.52,0.27,8
+SKU0171,Meat Item 0171,Meat,V006,Mainland Vendor 06,Mainland,LB,14,6.79,0.18,6
+SKU0172,Deli Item 0172,Deli,V016,Mainland Vendor 16,Mainland,EA,9,10.85,0.19,1
+SKU0173,Fresh Produce Item 0173,Fresh Produce,V002,Mainland Vendor 02,Mainland,LB,6,21.0,0.23,12
+SKU0174,Meat Item 0174,Meat,V024,Mainland Vendor 24,Mainland,LB,7,5.93,0.26,10
+SKU0175,Fresh Produce Item 0175,Fresh Produce,V017,Local Vendor 17,Local,CS,18,2.9,0.23,1
+SKU0176,Fresh Produce Item 0176,Fresh Produce,V001,Mainland Vendor 01,Mainland,CS,21,2.38,0.3,8
+SKU0177,Bakery Item 0177,Bakery,V001,Mainland Vendor 01,Mainland,CS,18,3.74,0.25,12
+SKU0178,Fresh Produce Item 0178,Fresh Produce,V024,Mainland Vendor 24,Mainland,LB,20,13.24,0.21,10
+SKU0179,Fresh Produce Item 0179,Fresh Produce,V024,Mainland Vendor 24,Mainland,CS,14,3.51,0.23,8
+SKU0180,Dairy Item 0180,Dairy,V009,Mainland Vendor 09,Mainland,EA,9,2.19,0.2,12
+SKU0181,Dairy Item 0181,Dairy,V013,Local Vendor 13,Local,CS,19,5.02,0.25,12
+SKU0182,Dairy Item 0182,Dairy,V009,Mainland Vendor 09,Mainland,LB,8,5.54,0.11,24
+SKU0183,Fresh Produce Item 0183,Fresh Produce,V021,Local Vendor 21,Local,CS,12,15.85,0.2,6
+SKU0184,Meat Item 0184,Meat,V024,Mainland Vendor 24,Mainland,EA,10,4.76,0.28,24
+SKU0185,Dairy Item 0185,Dairy,V006,Mainland Vendor 06,Mainland,CS,6,4.03,0.24,12
+SKU0186,Fresh Produce Item 0186,Fresh Produce,V014,Local Vendor 14,Local,LB,10,2.58,0.24,1
+SKU0187,Dairy Item 0187,Dairy,V021,Local Vendor 21,Local,CS,8,7.27,0.32,24
+SKU0188,Bakery Item 0188,Bakery,V017,Local Vendor 17,Local,LB,17,1.9,0.37,10
+SKU0189,Meat Item 0189,Meat,V009,Mainland Vendor 09,Mainland,CS,6,2.17,0.23,12
+SKU0190,Seafood Item 0190,Seafood,V006,Mainland Vendor 06,Mainland,EA,4,2.51,0.2,8
+SKU0191,Dairy Item 0191,Dairy,V008,Local Vendor 08,Local,CS,12,5.11,0.08,24
+SKU0192,Deli Item 0192,Deli,V011,Local Vendor 11,Local,CS,13,4.81,0.24,10
+SKU0193,Fresh Produce Item 0193,Fresh Produce,V001,Mainland Vendor 01,Mainland,EA,11,1.55,0.4,12
+SKU0194,Seafood Item 0194,Seafood,V024,Mainland Vendor 24,Mainland,EA,5,7.97,0.08,6
+SKU0195,Meat Item 0195,Meat,V018,Local Vendor 18,Local,LB,15,6.02,0.24,6
+SKU0196,Fresh Produce Item 0196,Fresh Produce,V016,Mainland Vendor 16,Mainland,EA,12,5.22,0.2,8
+SKU0197,Meat Item 0197,Meat,V015,Local Vendor 15,Local,CS,10,10.72,0.17,8
+SKU0198,Bakery Item 0198,Bakery,V002,Mainland Vendor 02,Mainland,LB,13,8.53,0.25,1
+SKU0199,Dairy Item 0199,Dairy,V002,Mainland Vendor 02,Mainland,LB,14,11.7,0.12,8
+SKU0200,Dairy Item 0200,Dairy,V023,Local Vendor 23,Local,LB,14,1.1,0.31,10
+SKU0201,Meat Item 0201,Meat,V023,Local Vendor 23,Local,LB,10,5.87,0.14,1
+SKU0202,Dairy Item 0202,Dairy,V020,Local Vendor 20,Local,EA,5,5.12,0.32,24
+SKU0203,Fresh Produce Item 0203,Fresh Produce,V024,Mainland Vendor 24,Mainland,CS,13,6.12,0.15,10
+SKU0204,Bakery Item 0204,Bakery,V010,Local Vendor 10,Local,CS,15,5.03,0.16,1
+SKU0205,Seafood Item 0205,Seafood,V005,Local Vendor 05,Local,LB,12,5.68,0.14,6
+SKU0206,Dairy Item 0206,Dairy,V001,Mainland Vendor 01,Mainland,EA,12,4.88,0.11,12
+SKU0207,Fresh Produce Item 0207,Fresh Produce,V014,Local Vendor 14,Local,CS,13,4.32,0.28,24
+SKU0208,Dairy Item 0208,Dairy,V003,Local Vendor 03,Local,CS,12,7.67,0.38,8
+SKU0209,Dairy Item 0209,Dairy,V010,Local Vendor 10,Local,EA,4,3.2,0.2,12
+SKU0210,Meat Item 0210,Meat,V014,Local Vendor 14,Local,EA,5,6.29,0.39,12
+SKU0211,Meat Item 0211,Meat,V009,Mainland Vendor 09,Mainland,CS,5,9.91,0.23,24
+SKU0212,Meat Item 0212,Meat,V019,Mainland Vendor 19,Mainland,LB,9,12.72,0.23,1
+SKU0213,Meat Item 0213,Meat,V012,Local Vendor 12,Local,LB,10,4.01,0.25,1
+SKU0214,Dairy Item 0214,Dairy,V011,Local Vendor 11,Local,CS,15,5.0,0.17,10
+SKU0215,Meat Item 0215,Meat,V021,Local Vendor 21,Local,CS,11,6.37,0.23,10
+SKU0216,Meat Item 0216,Meat,V015,Local Vendor 15,Local,LB,7,6.75,0.11,1
+SKU0217,Meat Item 0217,Meat,V013,Local Vendor 13,Local,EA,14,7.24,0.31,10
+SKU0218,Dairy Item 0218,Dairy,V017,Local Vendor 17,Local,EA,8,3.66,0.28,12
+SKU0219,Dairy Item 0219,Dairy,V010,Local Vendor 10,Local,LB,3,4.59,0.16,8
+SKU0220,Meat Item 0220,Meat,V003,Local Vendor 03,Local,EA,8,2.15,0.12,12
